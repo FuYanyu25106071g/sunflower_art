@@ -1,14 +1,33 @@
-# 交互式向日葵艺术生成器
+# Interactive Sunflower Art Generator
 
-## 项目描述
-基于叶序学原理的Python交互式生成艺术系统。使用黄金角度(137.5°)模拟自然界中向日葵种子的排列规律。
+## Project Description
+A Python interactive generative art system based on phyllotaxis principles. Uses the golden angle (137.5°) to simulate the natural arrangement of sunflower seeds in nature.
 
-## 功能特性
-- 🎨 实时生成向日葵图案
-- ⌨️ 键盘交互控制参数
-- 💾 一键保存艺术图片
-- 🌱 动态生长动画效果
+## Features
+- 🎨 Real-time sunflower pattern generation
+- ⌨️ Keyboard-interactive parameter control
+- 💾 One-click art image saving
+- 🌱 Dynamic growth animation effects
 
-## 安装依赖
+## Installation Dependencies
 ```bash
 pip install -r requirements.txt
+```
+
+## Running the Program
+```bash
+python main.py
+```
+
+## Controls
+- **↑/↓ Arrow Keys**: Adjust divergence angle
+- **←/→ Arrow Keys**: Adjust seed size
+- **Spacebar**: Pause/resume growth
+- **R Key**: Reset all parameters
+- **S Key**: Save current image
+- **ESC Key**: Exit program
+
+## Tech Stack
+- Python 3.x
+- Pygame (graphics rendering)
+- Mathematical principles: Phyllotaxis, polar coordinate transformation
